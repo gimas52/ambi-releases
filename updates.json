@@ -1,0 +1,15 @@
+{
+    "releases":  [
+                     {
+                         "versionCode":  9,
+                         "versionName":  "0.6.2",
+                         "url":  "https://github.com/gimas52/ambi-releases/releases/download/v0.6.2/Ambi-0.6.2.apk",
+                         "sha256":  "be2418c23c399ee9dd6aeb5ccc55e06aaca924772e4644e1037ab502d35670e2",
+                         "size":  2578054,
+                         "test":  false,
+                         "critical":  false,
+                         "date":  "2026-12-30",
+                         "notes":  "Обновления теперь приходят из нового репозитория Ambi. Логотип выровнен: знак и название стоят на одной линии."
+                     }
+                 ]
+}
