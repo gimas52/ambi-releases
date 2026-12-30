@@ -1,6 +1,17 @@
 {
     "releases":  [
                      {
+                         "versionCode":  10,
+                         "versionName":  "0.6.2.1",
+                         "url":  "https://github.com/gimas52/ambi-releases/releases/download/v0.6.2.1/Ambi-0.6.2.1.apk",
+                         "sha256":  "4456d66be684c27a6136751bf7840a4db19a83ce8da1d7be7e4b651bb16e991c",
+                         "size":  2578058,
+                         "test":  false,
+                         "critical":  false,
+                         "date":  "2026-12-31",
+                         "notes":  "Текст на экране обновлений выровнен по центру."
+                     },
+                     {
                          "versionCode":  9,
                          "versionName":  "0.6.2",
                          "url":  "https://github.com/gimas52/ambi-releases/releases/download/v0.6.2/Ambi-0.6.2.apk",
